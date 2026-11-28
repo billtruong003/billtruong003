@@ -9,7 +9,7 @@
     "element": "Light",
     "from": "C#"
   },
-  "title": "Berserker",
+  "title": "The Collector",
   "stats": [
     {
       "code": "STR",
@@ -48,7 +48,15 @@
       "percentile": 0.9471261774790207
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "collector",
+      "from": "2",
+      "to": "3",
+      "at": "2026-11-28T22:43:38.140Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -88,12 +96,12 @@
     {
       "id": "weekend-warrior",
       "tier": 1,
-      "value": 23
+      "value": 24
     },
     {
       "id": "gate-opener",
       "tier": 2,
-      "value": 31
+      "value": 32
     },
     {
       "id": "raider",
@@ -143,12 +151,12 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 124
+      "value": 125
     },
     {
       "id": "daily-grinder",
       "tier": 0,
-      "value": 5
+      "value": 6
     },
     {
       "id": "perfect-week",
@@ -158,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 36
+      "value": 39
     },
     {
       "id": "boss-slayer",
@@ -168,16 +176,21 @@
     {
       "id": "escape-artist",
       "tier": 1,
-      "value": 5
+      "value": 6
     },
     {
       "id": "collector",
-      "tier": 2,
-      "value": 9
+      "tier": 3,
+      "value": 10
     }
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-28",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-11-27",
         "cleared": 0,
@@ -454,17 +467,17 @@
         "total": 3
       }
     ],
-    "perfectDays": 5,
-    "run": 0,
+    "perfectDays": 6,
+    "run": 1,
     "bestRun": 3,
-    "questsDone": 36,
+    "questsDone": 39,
     "bosses": [
       "2026-10-26",
       "2026-10-12",
       "2026-10-05",
       "2026-09-28"
     ],
-    "escapes": 5,
+    "escapes": 6,
     "kinds": [
       "contribute",
       "mp",
@@ -474,8 +487,9 @@
       "average",
       "star",
       "issue",
-      "two-repos"
+      "two-repos",
+      "weekend"
     ]
   },
-  "syncedAt": "2026-11-28T00:29:00.191Z"
+  "syncedAt": "2026-11-28T22:43:38.140Z"
 }
