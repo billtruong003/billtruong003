@@ -2,7 +2,7 @@
   "login": "billtruong003",
   "level": 11,
   "overall": "SS",
-  "overallPercentile": 0.9877112523975906,
+  "overallPercentile": 0.9874979399671195,
   "layout": "bento",
   "class": {
     "name": "Holy Knight",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 26,
+      "value": 25,
       "rank": "SSS",
-      "percentile": 0.9979755351575059
+      "percentile": 0.9975753431672333
     },
     {
       "code": "LUK",
@@ -101,7 +101,7 @@
     {
       "id": "gate-opener",
       "tier": 2,
-      "value": 32
+      "value": 30
     },
     {
       "id": "raider",
@@ -151,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 120
+      "value": 121
     },
     {
       "id": "daily-grinder",
@@ -166,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 41
+      "value": 42
     },
     {
       "id": "boss-slayer",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-30",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-11-29",
         "cleared": 2,
@@ -475,7 +480,7 @@
     "perfectDays": 6,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 41,
+    "questsDone": 42,
     "bosses": [
       "2026-10-26",
       "2026-10-12",
@@ -496,5 +501,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-11-29T23:03:49.172Z"
+  "syncedAt": "2026-12-01T07:39:55.256Z"
 }
