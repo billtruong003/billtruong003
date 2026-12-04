@@ -2,7 +2,7 @@
   "login": "billtruong003",
   "level": 11,
   "overall": "SS",
-  "overallPercentile": 0.9874979399671195,
+  "overallPercentile": 0.9875248828309396,
   "layout": "bento",
   "class": {
     "name": "Holy Knight",
@@ -37,9 +37,9 @@
     },
     {
       "code": "LUK",
-      "value": 137,
+      "value": 138,
       "rank": "SSS",
-      "percentile": 0.9980926476946481
+      "percentile": 0.9981218195312116
     },
     {
       "code": "CHA",
@@ -126,7 +126,7 @@
     {
       "id": "star-collector",
       "tier": 2,
-      "value": 137
+      "value": 138
     },
     {
       "id": "beacon",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-04",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-03",
         "cleared": 0,
@@ -480,11 +485,6 @@
         "date": "2026-10-05",
         "cleared": 3,
         "total": 3
-      },
-      {
-        "date": "2026-10-04",
-        "cleared": 3,
-        "total": 3
       }
     ],
     "perfectDays": 6,
@@ -511,5 +511,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-03T18:45:16.211Z"
+  "syncedAt": "2026-12-04T23:49:44.550Z"
 }
