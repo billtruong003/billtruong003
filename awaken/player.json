@@ -2,7 +2,7 @@
   "login": "billtruong003",
   "level": 11,
   "overall": "SS",
-  "overallPercentile": 0.9875248828309396,
+  "overallPercentile": 0.987303254327621,
   "layout": "bento",
   "class": {
     "name": "Holy Knight",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 25,
+      "value": 24,
       "rank": "SSS",
-      "percentile": 0.9975753431672333
+      "percentile": 0.9970849722738985
     },
     {
       "code": "LUK",
@@ -78,7 +78,7 @@
     {
       "id": "night-owl",
       "tier": 0,
-      "value": 17
+      "value": 16
     },
     {
       "id": "early-bird",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-07",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-06",
         "cleared": 0,
@@ -472,11 +477,6 @@
         "date": "2026-10-08",
         "cleared": 3,
         "total": 3
-      },
-      {
-        "date": "2026-10-07",
-        "cleared": 3,
-        "total": 3
       }
     ],
     "perfectDays": 6,
@@ -503,5 +503,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-06T23:14:27.039Z"
+  "syncedAt": "2026-12-08T05:38:31.562Z"
 }
