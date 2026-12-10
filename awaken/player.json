@@ -2,7 +2,7 @@
   "login": "billtruong003",
   "level": 11,
   "overall": "SS",
-  "overallPercentile": 0.987303254327621,
+  "overallPercentile": 0.9871614750079588,
   "layout": "bento",
   "class": {
     "name": "Holy Knight",
@@ -43,9 +43,9 @@
     },
     {
       "code": "CHA",
-      "value": 18,
+      "value": 17,
       "rank": "S",
-      "percentile": 0.9471261774790207
+      "percentile": 0.9428804235570403
     }
   ],
   "events": [],
@@ -123,7 +123,7 @@
     {
       "id": "beacon",
       "tier": 1,
-      "value": 18
+      "value": 17
     },
     {
       "id": "guild-hopper",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-09",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-08",
         "cleared": 0,
@@ -472,11 +477,6 @@
         "date": "2026-10-10",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-09",
-        "cleared": 3,
-        "total": 3
       }
     ],
     "perfectDays": 6,
@@ -503,5 +503,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-09T02:29:46.708Z"
+  "syncedAt": "2026-12-10T06:46:29.884Z"
 }
