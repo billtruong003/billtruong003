@@ -78,12 +78,12 @@
     {
       "id": "night-owl",
       "tier": 0,
-      "value": 16
+      "value": 17
     },
     {
       "id": "early-bird",
       "tier": 1,
-      "value": 17
+      "value": 16
     },
     {
       "id": "weekend-warrior",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-14",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-13",
         "cleared": 0,
@@ -472,11 +477,6 @@
         "date": "2026-10-15",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-14",
-        "cleared": 1,
-        "total": 3
       }
     ],
     "perfectDays": 6,
@@ -503,5 +503,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-14T07:00:35.842Z"
+  "syncedAt": "2026-12-15T13:15:43.480Z"
 }
