@@ -2,7 +2,7 @@
   "login": "billtruong003",
   "level": 11,
   "overall": "SS",
-  "overallPercentile": 0.9869308562167657,
+  "overallPercentile": 0.9869576168880222,
   "layout": "bento",
   "class": {
     "name": "Holy Knight",
@@ -37,9 +37,9 @@
     },
     {
       "code": "LUK",
-      "value": 138,
+      "value": 139,
       "rank": "SSS",
-      "percentile": 0.9981218195312116
+      "percentile": 0.9981503921147935
     },
     {
       "code": "CHA",
@@ -78,7 +78,7 @@
     {
       "id": "night-owl",
       "tier": 0,
-      "value": 16
+      "value": 14
     },
     {
       "id": "early-bird",
@@ -93,7 +93,7 @@
     {
       "id": "gate-opener",
       "tier": 2,
-      "value": 32
+      "value": 31
     },
     {
       "id": "raider",
@@ -118,7 +118,7 @@
     {
       "id": "star-collector",
       "tier": 2,
-      "value": 138
+      "value": 139
     },
     {
       "id": "beacon",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-21",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-20",
         "cleared": 1,
@@ -472,11 +477,6 @@
         "date": "2026-10-22",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-21",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 6,
@@ -503,5 +503,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-20T20:32:25.933Z"
+  "syncedAt": "2026-12-21T23:31:03.362Z"
 }
