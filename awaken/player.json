@@ -48,7 +48,15 @@
       "percentile": 0.9428804235570403
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "quest-hunter",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-26T20:46:46.264Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -157,8 +165,8 @@
     },
     {
       "id": "quest-hunter",
-      "tier": 0,
-      "value": 49
+      "tier": 1,
+      "value": 50
     },
     {
       "id": "boss-slayer",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-26",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-25",
         "cleared": 1,
@@ -472,17 +485,12 @@
         "date": "2026-10-27",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-26",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 6,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 49,
+    "questsDone": 50,
     "bosses": [
       "2026-10-26",
       "2026-10-12",
@@ -503,5 +511,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-25T21:54:59.594Z"
+  "syncedAt": "2026-12-26T20:46:46.264Z"
 }
