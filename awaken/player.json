@@ -2,7 +2,7 @@
   "login": "billtruong003",
   "level": 11,
   "overall": "SS",
-  "overallPercentile": 0.9869576168880222,
+  "overallPercentile": 0.9867172482246022,
   "layout": "bento",
   "class": {
     "name": "Holy Knight",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 23,
+      "value": 22,
       "rank": "SSS",
-      "percentile": 0.9964814248300421
+      "percentile": 0.9957351112791684
     },
     {
       "code": "LUK",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-28",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-27",
         "cleared": 0,
@@ -480,11 +485,6 @@
         "date": "2026-10-29",
         "cleared": 2,
         "total": 3
-      },
-      {
-        "date": "2026-10-28",
-        "cleared": 1,
-        "total": 3
       }
     ],
     "perfectDays": 6,
@@ -511,5 +511,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-27T21:23:11.315Z"
+  "syncedAt": "2026-12-29T00:58:24.944Z"
 }
