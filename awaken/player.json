@@ -51,6 +51,13 @@
   "events": [
     {
       "kind": "achievement",
+      "subject": "escape-artist",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-30T22:44:20.471Z"
+    },
+    {
+      "kind": "achievement",
       "subject": "quest-hunter",
       "from": "0",
       "to": "1",
@@ -151,7 +158,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 113
+      "value": 114
     },
     {
       "id": "daily-grinder",
@@ -166,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 50
+      "value": 51
     },
     {
       "id": "boss-slayer",
@@ -175,8 +182,8 @@
     },
     {
       "id": "escape-artist",
-      "tier": 1,
-      "value": 9
+      "tier": 2,
+      "value": 10
     },
     {
       "id": "collector",
@@ -186,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-30",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-29",
         "cleared": 0,
@@ -480,24 +492,19 @@
         "date": "2026-10-31",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-30",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 6,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 50,
+    "questsDone": 51,
     "bosses": [
       "2026-10-26",
       "2026-10-12",
       "2026-10-05",
       "2026-09-28"
     ],
-    "escapes": 9,
+    "escapes": 10,
     "kinds": [
       "contribute",
       "mp",
@@ -511,5 +518,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-29T22:40:28.495Z"
+  "syncedAt": "2026-12-30T22:44:20.471Z"
 }
