@@ -108,7 +108,7 @@
     {
       "id": "gate-opener",
       "tier": 2,
-      "value": 31
+      "value": 32
     },
     {
       "id": "raider",
@@ -173,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 51
+      "value": 52
     },
     {
       "id": "boss-slayer",
@@ -193,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-31",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-30",
         "cleared": 1,
@@ -487,17 +492,12 @@
         "date": "2026-11-01",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-31",
-        "cleared": 1,
-        "total": 3
       }
     ],
     "perfectDays": 6,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 51,
+    "questsDone": 52,
     "bosses": [
       "2026-10-26",
       "2026-10-12",
@@ -518,5 +518,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-30T22:44:20.471Z"
+  "syncedAt": "2026-12-31T22:37:09.913Z"
 }
